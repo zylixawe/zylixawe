@@ -1,141 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#070b12">
-  <meta name="description" content="Zylix Awe — building in digital business, Web3, marketing and technology. Strategic outreach and content for crypto campaigns.">
-  <title>Zylix Awe — Building What's Next</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101411">
+  <meta name="description" content="Zylix Awe — digital business, Web3, marketing and thoughtful campaign outreach.">
+  <title>Zylix Awe — Digital Growth, Built with Intention</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#070b12;--panel:#0d1420;--panel2:#101b29;--text:#f3f7fb;--muted:#91a0b3;--line:rgba(159,185,210,.14);--cyan:#5eead4;--blue:#60a5fa;--lime:#b8f36b;--max:1160px}
+    :root{--bg:#101411;--surface:#171d19;--surface2:#1d251f;--ink:#f2f1e9;--muted:#a1aaa0;--line:rgba(225,235,222,.12);--accent:#b7e47a;--accent-dark:#26351b;--max:1160px}
     *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{background:var(--bg);color:var(--text);font-family:Manrope, sans-serif;line-height:1.7;overflow-x:hidden}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 80% 8%,rgba(25,112,145,.16),transparent 34%),radial-gradient(ellipse at 10% 42%,rgba(45,76,151,.13),transparent 35%),linear-gradient(180deg,#080d15,#070b12 65%)}
-    #network{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.55}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 8%,rgba(126,157,83,.11),transparent 32%),linear-gradient(145deg,#111712,#101411 60%)}
     a{color:inherit;text-decoration:none}
-    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
-    .mono{font-family:"DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;color:var(--cyan)}
-    .topbar{position:sticky;top:0;z-index:20;background:rgba(7,11,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.12em;font-size:.92rem}
-    .brand img{width:39px;height:39px;object-fit:contain;border-radius:11px}
-    .brand span{color:var(--cyan)}
-    .navlinks{display:flex;align-items:center;gap:30px;color:#b6c2d0;font-size:.82rem;font-weight:700}
-    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--cyan)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid rgba(94,234,212,.45);border-radius:8px;background:rgba(94,234,212,.09);color:#dffff9;font-weight:800;font-size:.8rem;transition:transform .25s,background .25s,border-color .25s}
-    .nav-cta:hover,.btn:hover{transform:translateY(-3px);background:rgba(94,234,212,.16);border-color:var(--cyan)}
-    .hero{min-height:690px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px;padding:95px 0 105px;position:relative}
-    .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:25px}
-    .eyebrow:before{content:"";width:30px;height:1px;background:var(--cyan)}
-    h1{font-size:clamp(3.3rem,7.2vw,6.5rem);line-height:.99;letter-spacing:-.075em;font-weight:800;max-width:760px}
-    h1 .gradient{background:linear-gradient(105deg,#eafcff 5%,#65e9d4 48%,#78a9ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero-copy{max-width:570px;color:#a9b6c5;font-size:1.04rem;margin:27px 0 32px}
-    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
-    .btn.primary{background:linear-gradient(110deg,#5eead4,#80e7bb);color:#06110f;border:0;box-shadow:0 8px 35px rgba(94,234,212,.15)}
-    .btn.secondary{background:rgba(255,255,255,.025);border-color:var(--line);color:#dce6ef}
-    .hero-note{margin-top:26px;color:#77889c;font: .68rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
-    .orbital{height:470px;position:relative;display:grid;place-items:center;isolation:isolate}
-    .orbital:before,.orbital:after{content:"";position:absolute;border:1px solid rgba(94,234,212,.18);border-radius:50%;width:360px;height:360px;transform:rotateX(64deg) rotate(-20deg);box-shadow:0 0 65px rgba(94,234,212,.06),inset 0 0 55px rgba(94,234,212,.04);animation:orbit 18s linear infinite}
-    .orbital:after{width:280px;height:280px;border-color:rgba(96,165,250,.24);transform:rotateX(65deg) rotate(40deg);animation-direction:reverse;animation-duration:24s}
-    .core{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 35% 30%,#244b59,#122333 50%,#0a111c 78%);border:1px solid rgba(94,234,212,.42);box-shadow:0 0 80px rgba(45,212,191,.18),inset 0 0 35px rgba(94,234,212,.13);animation:float 5s ease-in-out infinite}
-    .core:before{content:"";position:absolute;inset:-12px;border:1px solid rgba(94,234,212,.13);border-radius:50%;border-top-color:var(--cyan);animation:spin 8s linear infinite}
-    .core img{width:105px;height:105px;object-fit:contain;filter:drop-shadow(0 0 20px rgba(94,234,212,.25))}
-    .orbit-tag{position:absolute;padding:9px 13px;border:1px solid var(--line);background:rgba(12,20,31,.82);backdrop-filter:blur(12px);border-radius:7px;color:#cbd8e5;font: .65rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 40px rgba(0,0,0,.25)}
-    .tag-a{top:52px;left:0}.tag-b{right:-5px;top:130px}.tag-c{bottom:65px;left:10px}.tag-d{right:0;bottom:48px}
-    .signal{display:inline-block;width:7px;height:7px;background:var(--lime);border-radius:50%;margin-right:8px;box-shadow:0 0 12px var(--lime);animation:pulse 2s infinite}
+    .wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
+    .eyebrow{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(16,20,17,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.12em;font-size:.86rem}
+    .brand img{width:37px;height:37px;object-fit:contain;border-radius:9px}
+    .brand .brand-accent{color:var(--accent)}
+    .navlinks{display:flex;gap:31px;color:#c0c8bd;font-size:.82rem;font-weight:600}
+    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--accent)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:49px;padding:0 20px;border-radius:4px;border:1px solid transparent;font-size:.78rem;font-weight:700;letter-spacing:.015em;transition:transform .2s,background .2s,border-color .2s}
+    .button:hover{transform:translateY(-2px)}
+    .button-primary{background:var(--accent);color:#182014}
+    .button-primary:hover{background:#c8ef8b}
+    .button-quiet{border-color:rgba(225,235,222,.22);color:var(--ink);background:transparent}
+    .button-quiet:hover{border-color:var(--accent);color:var(--accent)}
+    .arrow{font-size:1rem;line-height:1}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:70px;padding:92px 0 105px}
+    .hero .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:25px}
+    .hero .eyebrow:before{content:"";width:27px;height:1px;background:var(--accent)}
+    h1,h2,h3{font-family:Manrope,sans-serif}
+    h1{font-size:clamp(3.4rem,7vw,6.35rem);line-height:1.01;letter-spacing:-.075em;font-weight:700;max-width:740px}
+    h1 span{color:var(--accent)}
+    .hero-copy{max-width:540px;margin:27px 0 31px;color:#b2bbb0;font-size:1.03rem}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-footnote{margin-top:25px;color:#778276;font-size:.72rem;letter-spacing:.035em}
+    .visual{min-height:420px;position:relative;display:grid;place-items:center}
+    .visual-frame{position:absolute;inset:30px 12px;border:1px solid rgba(183,228,122,.17);border-radius:48% 48% 46% 46%;transform:rotate(-12deg);background:radial-gradient(circle at 50% 45%,rgba(183,228,122,.11),transparent 54%);box-shadow:inset 0 0 80px rgba(183,228,122,.035)}
+    .visual-frame:before,.visual-frame:after{content:"";position:absolute;border:1px solid rgba(183,228,122,.15);border-radius:50%;inset:35px -22px;transform:rotate(48deg)}
+    .visual-frame:after{inset:72px -42px;transform:rotate(-48deg);border-color:rgba(183,228,122,.09)}
+    .visual-core{position:relative;width:178px;height:178px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#273426,#151d17);border:1px solid rgba(183,228,122,.4);box-shadow:0 0 90px rgba(183,228,122,.12),inset 0 0 35px rgba(183,228,122,.07);animation:gentleFloat 6s ease-in-out infinite}
+    .visual-core img{width:100px;height:100px;object-fit:contain}
+    .visual-dot{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px rgba(183,228,122,.7)}
+    .dot-one{top:70px;left:23%}.dot-two{right:12%;top:45%}.dot-three{bottom:57px;left:35%}
+    .visual-caption{position:absolute;bottom:5px;right:0;color:#859080;font-size:.66rem;letter-spacing:.13em;text-transform:uppercase}
     .section{padding:105px 0;border-top:1px solid var(--line)}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:42px}
-    .section-head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.08;letter-spacing:-.06em;margin-top:13px}
-    .section-head p{max-width:430px;color:var(--muted);font-size:.93rem}
-    .about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:start}
-    .about-mark{min-height:290px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(94,234,212,.09),rgba(96,165,250,.035) 55%,rgba(255,255,255,.015));display:flex;flex-direction:column;justify-content:space-between;padding:28px;overflow:hidden;position:relative}
-    .about-mark:after{content:"Z";position:absolute;font-size:19rem;line-height:1;font-weight:800;right:-20px;bottom:-85px;color:rgba(94,234,212,.055)}
-    .about-mark strong{font-size:1.45rem;letter-spacing:-.04em;max-width:180px;line-height:1.2}
-    .about-text p{color:#aebaca;margin-bottom:19px;font-size:1rem}
-    .about-text p:last-child{margin-bottom:0;color:#e2eaf2}
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .service{padding:28px 25px 30px;min-height:290px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(16,27,41,.9),rgba(10,17,27,.9));transition:transform .3s,border-color .3s,box-shadow .3s;position:relative;overflow:hidden}
-    .service:before{content:"";position:absolute;width:130px;height:130px;right:-60px;top:-65px;border-radius:50%;background:rgba(94,234,212,.07);filter:blur(5px)}
-    .service:hover{transform:translateY(-7px);border-color:rgba(94,234,212,.42);box-shadow:0 20px 55px rgba(0,0,0,.2)}
-    .service-num{font: .7rem "DM Mono",monospace;color:var(--cyan)}
-    .service-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:10px;background:rgba(94,234,212,.09);border:1px solid rgba(94,234,212,.16);font-size:1.25rem;margin:30px 0 20px}
-    .service h3{font-size:1.15rem;margin-bottom:10px;letter-spacing:-.025em}
-    .service p{font-size:.86rem;color:var(--muted)}
-    .why{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-    .why-card{padding:27px;border:1px solid var(--line);border-radius:11px;background:rgba(13,20,32,.72)}
-    .why-card h3{font-size:1rem;margin-bottom:8px}.why-card p{font-size:.88rem;color:var(--muted)}
-    .why-card .check{color:var(--cyan);font-size:1.2rem;margin-bottom:17px}
-    .cta-panel{padding:58px;border-radius:16px;border:1px solid rgba(94,234,212,.22);background:radial-gradient(ellipse at 85% 10%,rgba(94,234,212,.13),transparent 35%),linear-gradient(120deg,#101d2a,#0b1420);display:flex;align-items:center;justify-content:space-between;gap:35px;position:relative;overflow:hidden}
-    .cta-panel h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.06em;margin:12px 0}
-    .cta-panel p{color:var(--muted);max-width:520px;font-size:.9rem}
-    footer{border-top:1px solid var(--line);padding:34px 0 40px}
+    .section-heading{display:grid;grid-template-columns:1fr .72fr;gap:50px;align-items:end;margin-bottom:43px}
+    .section-heading h2{font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:1.08;letter-spacing:-.065em;margin-top:13px}
+    .section-heading p{color:var(--muted);font-size:.94rem;max-width:440px}
+    .about-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:70px;align-items:stretch}
+    .about-card{padding:29px;border:1px solid var(--line);background:linear-gradient(145deg,#1a221b,#141a16);min-height:270px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .about-card:after{content:"Z";position:absolute;right:4px;bottom:-105px;font-family:Manrope,sans-serif;font-size:20rem;font-weight:800;line-height:1;color:rgba(183,228,122,.045)}
+    .about-card strong{font-family:Manrope,sans-serif;font-size:1.65rem;line-height:1.2;letter-spacing:-.045em;max-width:210px;z-index:1}
+    .about-copy p{color:#b5beb3;margin-bottom:17px;font-size:.98rem}
+    .about-copy p:last-child{margin-bottom:0;color:var(--ink)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .service{padding:27px 25px 30px;min-height:280px;background:var(--surface);border:1px solid var(--line);transition:transform .25s,border-color .25s,background .25s}
+    .service:hover{transform:translateY(-5px);border-color:rgba(183,228,122,.4);background:#1a231c}
+    .service-index{font-size:.68rem;color:var(--accent);letter-spacing:.13em;font-weight:700}
+    .service-symbol{width:42px;height:42px;margin:29px 0 22px;display:grid;place-items:center;border:1px solid rgba(183,228,122,.24);color:var(--accent);font-size:1.15rem}
+    .service h3{font-size:1.13rem;letter-spacing:-.025em;margin-bottom:10px}
+    .service p{color:var(--muted);font-size:.86rem}
+    .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+    .approach-item{background:var(--bg);padding:27px}
+    .approach-item .number{font-family:Manrope,sans-serif;color:var(--accent);font-size:1.7rem;font-weight:700;margin-bottom:22px}
+    .approach-item h3{font-size:1rem;margin-bottom:8px}
+    .approach-item p{font-size:.86rem;color:var(--muted)}
+    .contact-panel{padding:58px;background:#1a231b;border:1px solid rgba(183,228,122,.2);display:flex;align-items:center;justify-content:space-between;gap:35px}
+    .contact-panel h2{font-size:clamp(2.1rem,4vw,3.25rem);line-height:1.1;letter-spacing:-.06em;margin:12px 0}
+    .contact-panel p{color:var(--muted);max-width:500px;font-size:.9rem}
+    footer{border-top:1px solid var(--line);padding:32px 0 38px}
     .footer-row{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
-    .footer-copy{color:#718196;font-size:.76rem}
-    .socials{display:flex;gap:10px;flex-wrap:wrap}
-    .socials a{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border:1px solid var(--line);border-radius:7px;color:#d5e0eb;font-size:.77rem;font-weight:800;transition:.2s}
-    .socials a:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
-    .socials svg{width:16px;height:16px;fill:currentColor}
-    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-    .reveal.visible{opacity:1;transform:translateY(0)}
-    @keyframes orbit{to{transform:rotateX(64deg) rotate(340deg)}}
-    @keyframes spin{to{transform:rotate(360deg)}}
-    @keyframes float{50%{transform:translateY(-12px)}}
-    @keyframes pulse{50%{opacity:.45;box-shadow:0 0 3px var(--lime)}}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:10px;padding:80px 0 55px}.hero-copy{max-width:650px}.orbital{height:390px;max-width:550px;width:100%;margin:auto}.section{padding:78px 0}.about-grid{grid-template-columns:1fr;gap:25px}.about-mark{min-height:210px}.services{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.cta-panel{padding:38px;align-items:flex-start;flex-direction:column}}
-    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.navlinks{display:none}.brand{font-size:.8rem}.nav-cta{padding:10px 12px;font-size:.72rem}.hero{min-height:auto;padding:75px 0 35px}h1{font-size:clamp(3.15rem,16vw,5rem)}.hero-copy{font-size:.94rem}.orbital{height:320px}.orbital:before{width:265px;height:265px}.orbital:after{width:205px;height:205px}.core{width:145px;height:145px}.core img{width:82px;height:82px}.tag-a{top:30px;left:0}.tag-b{right:0;top:85px}.tag-c{bottom:38px;left:0}.tag-d{right:0;bottom:30px}.orbit-tag{font-size:.55rem;padding:7px 9px}.services,.why{grid-template-columns:1fr}.service{min-height:250px}.section{padding:68px 0}.cta-panel{padding:28px 23px}.footer-row{align-items:flex-start;flex-direction:column}.socials{width:100%}.socials a{flex:1;justify-content:center;min-width:90px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    .footer-note{font-size:.73rem;color:#7e897c;margin-top:8px}
+    .socials{display:flex;gap:9px;flex-wrap:wrap}
+    .socials a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border:1px solid var(--line);font-size:.76rem;font-weight:600;color:#c7d0c4;transition:border-color .2s,color .2s}
+    .socials a:hover{border-color:var(--accent);color:var(--accent)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.in-view{opacity:1;transform:none}
+    @keyframes gentleFloat{50%{transform:translateY(-9px)}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:25px;padding:80px 0 55px}.visual{min-height:350px;max-width:560px;width:100%;margin:auto}.section{padding:80px 0}.about-grid{grid-template-columns:1fr;gap:24px}.about-card{min-height:205px}.section-heading{grid-template-columns:1fr;gap:18px}.service-grid{grid-template-columns:1fr 1fr}.contact-panel{align-items:flex-start;flex-direction:column;padding:40px}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:68px}.navlinks{display:none}.brand{font-size:.78rem}.nav .button{min-height:41px;padding:0 12px;font-size:.69rem}.hero{padding:68px 0 38px;min-height:auto}h1{font-size:clamp(3.15rem,15vw,4.8rem)}.hero-copy{font-size:.95rem}.visual{min-height:300px}.visual-core{width:145px;height:145px}.visual-core img{width:82px;height:82px}.visual-frame{inset:24px 18px}.section{padding:68px 0}.service-grid,.approach{grid-template-columns:1fr}.service{min-height:230px}.approach{gap:1px}.contact-panel{padding:30px 23px}.footer-row{align-items:flex-start;flex-direction:column}.socials{width:100%}.socials a{flex:1}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-  <canvas id="network" aria-hidden="true"></canvas>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Zylix Awe home"><img src="logo.png" alt=""><span>ZYLIX</span> AWE</a>
+      <a class="brand" href="#home" aria-label="Zylix Awe home"><img src="logo.png" alt=""><span class="brand-accent">ZYLIX</span> AWE</a>
       <nav class="navlinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#services">What I Offer</a><a href="#why">Why Me</a>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#approach">Approach</a>
       </nav>
-      <a class="nav-cta" href="mailto:abdulbasitawe44@gmail.com">LET'S CONNECT ↗</a>
+      <a class="button button-primary" href="mailto:abdulbasitawe44@gmail.com?subject=Campaign%20enquiry">Discuss a campaign <span class="arrow">↗</span></a>
     </div>
   </header>
 
   <main>
     <section class="wrap hero" id="home">
-      <div class="hero-content">
-        <div class="eyebrow mono"><span class="signal"></span>Independent mind. Builder's mindset.</div>
-        <h1>BUILDING<br><span class="gradient">WHAT'S NEXT.</span></h1>
-        <p class="hero-copy">I don't wait for opportunities. I look for them, create them, and grow them. Exploring the intersection of digital business, Web3, marketing and technology — one meaningful move at a time.</p>
+      <div class="reveal">
+        <div class="eyebrow">Digital business · Web3 · Marketing</div>
+        <h1>Digital growth,<br><span>built with intent.</span></h1>
+        <p class="hero-copy">I build opportunities through digital business, Web3, marketing and technology. I believe in learning continuously, creating real value and growing projects with a long-term mindset.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#services">EXPLORE WHAT I DO <span>↗</span></a>
-          <a class="btn secondary" href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer">FOLLOW THE JOURNEY ↗</a>
+          <a class="button button-primary" href="#services">Explore services <span class="arrow">↓</span></a>
+          <a class="button button-quiet" href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer">Follow on X <span class="arrow">↗</span></a>
         </div>
-        <div class="hero-note">Curiosity in motion · Value over noise · Built for the long term</div>
+        <p class="hero-footnote">Curious by nature. A builder by choice. Focused on what lasts.</p>
       </div>
-      <div class="orbital" aria-label="Abstract animated Web3 network artwork">
-        <span class="orbit-tag tag-a">WEB3 / DIGITAL</span>
-        <span class="orbit-tag tag-b">IDEAS → IMPACT</span>
-        <span class="orbit-tag tag-c">GROWTH MINDSET</span>
-        <span class="orbit-tag tag-d"><span class="signal"></span>Always building</span>
-        <div class="core"><img src="logo.png" alt="Zylix Awe logo"></div>
+      <div class="visual reveal" aria-label="Subtle abstract Web3-inspired visual">
+        <div class="visual-frame"></div><span class="visual-dot dot-one"></span><span class="visual-dot dot-two"></span><span class="visual-dot dot-three"></span>
+        <div class="visual-core"><img src="logo.png" alt="Zylix Awe"></div>
+        <div class="visual-caption">Ideas into meaningful progress</div>
       </div>
     </section>
 
     <section class="section" id="about">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="mono">01 / THE PERSON BEHIND THE BUILD</div><h2>More than a title.<br>A mindset.</h2></div>
-          <p>Learning, connecting and creating with a long-term view. The goal is not just to be present in the digital space — it's to contribute something that lasts.</p>
+        <div class="section-heading reveal">
+          <div><div class="eyebrow">01 / About</div><h2>A builder's mindset.<br>A long-term view.</h2></div>
+          <p>Every skill learned, connection made and project explored is another step towards building something respected and lasting.</p>
         </div>
         <div class="about-grid reveal">
-          <div class="about-mark"><div class="mono">ABOUT / ZYLIX AWE</div><strong>Still growing.<br>Never standing still.</strong><div class="mono">THE BEGINNING IS NOW ↗</div></div>
-          <div class="about-text">
+          <div class="about-card"><div class="eyebrow">The person behind the work</div><strong>Still growing.<br>Never standing still.</strong><div class="eyebrow">Zylix Awe</div></div>
+          <div class="about-copy">
             <p>I am a builder. I don't wait for opportunities. I look for them, create them, and grow them. I am passionate about digital business, Web3, marketing, and technology.</p>
             <p>I enjoy learning new skills, building communities, promoting ideas, and helping projects grow. I believe in long-term growth. Every skill I learn, every connection I make, and every project I work on is a step toward building a respected brand.</p>
             <p>My goal is to create businesses that last, earn from my knowledge, and become known for delivering value. I am still growing, but I refuse to stay where I started.</p>
-            <p>This is only the beginning.<br><strong>— Zylix Awe</strong></p>
+            <p><strong>This is only the beginning. — Zylix Awe</strong></p>
           </div>
         </div>
       </div>
@@ -143,38 +139,37 @@
 
     <section class="section" id="services">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="mono">02 / WHAT I OFFER</div><h2>Make the right<br>people pay attention.</h2></div>
-          <p>Focused digital outreach for crypto and airdrop campaigns — connecting projects with relevant communities through clear messaging and measurable activity.</p>
+        <div class="section-heading reveal">
+          <div><div class="eyebrow">02 / What I offer</div><h2>Clear outreach.<br>Relevant attention.</h2></div>
+          <p>Practical campaign support for crypto and airdrop projects, with a focus on reaching relevant communities and communicating the offer clearly.</p>
         </div>
-        <div class="services">
-          <article class="service reveal"><div class="service-num">SERVICE / 01</div><div class="service-icon">◎</div><h3>Targeted Outreach</h3><p>I use relevant platforms and communities where cryptocurrency enthusiasts are active, helping campaigns put their links in front of an audience that makes sense.</p></article>
-          <article class="service reveal"><div class="service-num">SERVICE / 02</div><div class="service-icon">✳</div><h3>Engaging Content</h3><p>I create clear, compelling promotional messages that communicate an airdrop's value and encourage interested users to learn more and sign up.</p></article>
-          <article class="service reveal"><div class="service-num">SERVICE / 03</div><div class="service-icon">⌁</div><h3>Analytics Tracking</h3><p>I track engagement signals and share useful performance insights, giving campaigns a clearer view of how their outreach is doing.</p></article>
+        <div class="service-grid">
+          <article class="service reveal"><div class="service-index">01 — REACH</div><div class="service-symbol">↗</div><h3>Targeted outreach</h3><p>Connect campaign links with relevant platforms and communities where cryptocurrency enthusiasts are active.</p></article>
+          <article class="service reveal"><div class="service-index">02 — COMMUNICATE</div><div class="service-symbol">✳</div><h3>Engaging content</h3><p>Create clear promotional messages that explain an airdrop's benefits and invite interested people to sign up.</p></article>
+          <article class="service reveal"><div class="service-index">03 — UNDERSTAND</div><div class="service-symbol">⌁</div><h3>Analytics tracking</h3><p>Review engagement metrics and share useful insights into how campaign links and outreach are performing.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="why">
+    <section class="section" id="approach">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="mono">03 / WHY WORK WITH ME</div><h2>Intentional work.<br>Meaningful growth.</h2></div>
-          <p>Good promotion is more than dropping links. It takes audience awareness, thoughtful communication and a commitment to doing things properly.</p>
+        <div class="section-heading reveal">
+          <div><div class="eyebrow">03 / Why work with me</div><h2>Thoughtful work.<br>Real direction.</h2></div>
+          <p>Good promotion is not just about posting links. It starts with understanding the audience, respecting the community and communicating honestly.</p>
         </div>
-        <div class="why">
-          <article class="why-card reveal"><div class="check">✦</div><h3>Crypto-space understanding</h3><p>I understand the crypto environment and the importance of reaching people who are genuinely interested in a campaign.</p></article>
-          <article class="why-card reveal"><div class="check">✦</div><h3>Tailored outreach</h3><p>Each campaign deserves a considered approach, with messaging and community selection shaped around its goals.</p></article>
-          <article class="why-card reveal"><div class="check">✦</div><h3>Value-led communication</h3><p>I aim to make campaign information clear and useful, without relying on misleading claims or empty hype.</p></article>
-          <article class="why-card reveal"><div class="check">✦</div><h3>Long-term perspective</h3><p>I value relationships, learning and consistent improvement — not just a quick burst of attention.</p></article>
+        <div class="approach reveal">
+          <article class="approach-item"><div class="number">01</div><h3>Crypto-space awareness</h3><p>An understanding of the space and the interests that shape how people discover projects.</p></article>
+          <article class="approach-item"><div class="number">02</div><h3>Campaign-led thinking</h3><p>Outreach and messaging shaped around the project's audience, goals and context.</p></article>
+          <article class="approach-item"><div class="number">03</div><h3>Value over hype</h3><p>Clear communication, sensible expectations and a focus on building trust over time.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap">
-        <div class="cta-panel reveal">
-          <div><div class="mono">YOUR NEXT CAMPAIGN STARTS HERE</div><h2>Let's build<br>something that moves.</h2><p>Have a crypto campaign, airdrop or digital project in mind? Let's talk about your goals and how thoughtful outreach can support them.</p></div>
-          <a class="btn primary" href="mailto:abdulbasitawe44@gmail.com?subject=Let's%20discuss%20a%20campaign">START A CONVERSATION ↗</a>
+        <div class="contact-panel reveal">
+          <div><div class="eyebrow">Have a project in mind?</div><h2>Let's make the next<br>move count.</h2><p>Tell me about your crypto campaign, airdrop or digital project. We can discuss the audience, the goal and the right way to get the message out.</p></div>
+          <a class="button button-primary" href="mailto:abdulbasitawe44@gmail.com?subject=Let's%20discuss%20a%20campaign">Start a conversation <span class="arrow">↗</span></a>
         </div>
       </div>
     </section>
@@ -182,54 +177,24 @@
 
   <footer>
     <div class="wrap footer-row">
-      <div><a class="brand" href="#home"><img src="logo.png" alt=""><span>ZYLIX</span> AWE</a><div class="footer-copy">© <span id="year"></span> Zylix Awe. Built with a long-term mindset.</div></div>
-      <div class="socials" aria-label="Contact and social links">
-        <a href="mailto:abdulbasitawe44@gmail.com" aria-label="Email Zylix Awe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5Z"/></svg>Email</a>
-        <a href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer" aria-label="Zylix Awe on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 13.6 4.7 22H1.5l7.3-8.4L.8 2h6.5l4.5 7.9L18.9 2Zm-1.1 17.8h1.7L6.3 4.1H4.5Z"/></svg>X / Twitter</a>
-        <a href="https://wa.me/2348165882199" target="_blank" rel="noopener noreferrer" aria-label="Chat with Zylix Awe on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.4 23.5l6-1.6A11.8 11.8 0 0 0 20.5 3.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4a11 11 0 0 0 4.2 3.7c.6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>WhatsApp</a>
-      </div>
+      <div><a class="brand" href="#home"><img src="logo.png" alt=""><span class="brand-accent">ZYLIX</span> AWE</a><p class="footer-note">© <span id="year"></span> Zylix Awe. Built with a long-term mindset.</p></div>
+      <nav class="socials" aria-label="Contact links">
+        <a href="mailto:abdulbasitawe44@gmail.com">Email ↗</a>
+        <a href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
+        <a href="https://wa.me/2348165882199" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+      </nav>
     </div>
   </footer>
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const revealItems = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window && !reduceMotion) {
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const items = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window && !reduceMotion) {
       const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+        if (entry.isIntersecting) { entry.target.classList.add("in-view"); observer.unobserve(entry.target); }
       }), {threshold: .12});
-      revealItems.forEach(item => observer.observe(item));
-    } else revealItems.forEach(item => item.classList.add('visible'));
-
-    // Lightweight animated Web3-inspired node field. Respects reduced-motion settings.
-    const canvas = document.getElementById('network');
-    const ctx = canvas.getContext('2d');
-    let points = [], w = 0, h = 0, raf = 0;
-    function resize() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      w = window.innerWidth; h = window.innerHeight;
-      canvas.width = w * dpr; canvas.height = h * dpr;
-      canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const count = Math.min(75, Math.max(28, Math.floor(w * h / 18000)));
-      points = Array.from({length: count}, () => ({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22}));
-    }
-    function draw() {
-      ctx.clearRect(0,0,w,h);
-      for (let i=0;i<points.length;i++) {
-        const p=points[i]; p.x+=p.vx; p.y+=p.vy;
-        if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
-        ctx.beginPath();ctx.arc(p.x,p.y,1.25,0,Math.PI*2);ctx.fillStyle='rgba(94,234,212,.42)';ctx.fill();
-        for(let j=i+1;j<points.length;j++){
-          const q=points[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.sqrt(dx*dx+dy*dy);
-          if(dist<125){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle='rgba(96,165,250,'+((1-dist/125)*.12)+')';ctx.lineWidth=.7;ctx.stroke();}
-        }
-      }
-      raf=requestAnimationFrame(draw);
-    }
-    resize();
-    if(!reduceMotion){draw();window.addEventListener('resize',()=>{cancelAnimationFrame(raf);resize();draw();},{passive:true});}
-    else {ctx.clearRect(0,0,w,h);}
+      items.forEach(item => observer.observe(item));
+    } else items.forEach(item => item.classList.add("in-view"));
   </script>
 </body>
 </html>
