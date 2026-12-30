@@ -10,25 +10,25 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#101411;--surface:#171d19;--surface2:#1d251f;--ink:#f2f1e9;--muted:#a1aaa0;--line:rgba(225,235,222,.12);--accent:#b7e47a;--accent-dark:#26351b;--max:1160px}
+    :root{--bg:#090f12;--surface:#111b1d;--surface2:#172326;--ink:#f3f6f3;--muted:#9aa9a6;--line:rgba(190,220,211,.12);--accent:#64e6b1;--accent-dark:#102b25;--max:1160px}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;scroll-padding-top:88px}
     body{background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 8%,rgba(126,157,83,.11),transparent 32%),linear-gradient(145deg,#111712,#101411 60%)}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 8%,rgba(54,181,142,.13),transparent 32%),linear-gradient(145deg,#0c1718,#090f12 60%)}
     a{color:inherit;text-decoration:none}
     .wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
     .eyebrow{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
     .topbar{position:sticky;top:0;z-index:10;background:rgba(16,20,17,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
     .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:30px}
     .brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.12em;font-size:.86rem}
-    .brand img{width:37px;height:37px;object-fit:contain;border-radius:9px}
+    .brand-mark{width:39px;height:39px;display:grid;place-items:center;border:1px solid rgba(100,230,177,.34);border-radius:11px;background:linear-gradient(145deg,#17342d,#0e1b1c);box-shadow:0 7px 24px rgba(35,190,140,.12)}.brand-mark svg{width:25px;height:25px;display:block}
     .brand .brand-accent{color:var(--accent)}
     .navlinks{display:flex;gap:31px;color:#c0c8bd;font-size:.82rem;font-weight:600}
     .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--accent)}
     .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:49px;padding:0 20px;border-radius:4px;border:1px solid transparent;font-size:.78rem;font-weight:700;letter-spacing:.015em;transition:transform .2s,background .2s,border-color .2s}
     .button:hover{transform:translateY(-2px)}
-    .button-primary{background:var(--accent);color:#182014}
-    .button-primary:hover{background:#c8ef8b}
+    .button-primary{background:var(--accent);color:#092019}
+    .button-primary:hover{background:#8af2c8}
     .button-quiet{border-color:rgba(225,235,222,.22);color:var(--ink);background:transparent}
     .button-quiet:hover{border-color:var(--accent);color:var(--accent)}
     .arrow{font-size:1rem;line-height:1}
@@ -41,8 +41,8 @@
     .hero-copy{max-width:540px;margin:27px 0 31px;color:#b2bbb0;font-size:1.03rem}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
     .hero-footnote{margin-top:25px;color:#778276;font-size:.72rem;letter-spacing:.035em}
-    .visual{min-height:420px;position:relative;display:grid;place-items:center}
-    .visual-frame{position:absolute;inset:30px 12px;border:1px solid rgba(183,228,122,.17);border-radius:48% 48% 46% 46%;transform:rotate(-12deg);background:radial-gradient(circle at 50% 45%,rgba(183,228,122,.11),transparent 54%);box-shadow:inset 0 0 80px rgba(183,228,122,.035)}
+    .visual{min-height:420px;position:relative;display:grid;place-items:center;padding:20px}
+    .visual-frame{position:absolute;inset:30px 12px;border:1px solid rgba(100,230,177,.17);border-radius:48% 48% 46% 46%;transform:rotate(-12deg);background:radial-gradient(circle at 50% 45%,rgba(183,228,122,.11),transparent 54%);box-shadow:inset 0 0 80px rgba(183,228,122,.035)}
     .visual-frame:before,.visual-frame:after{content:"";position:absolute;border:1px solid rgba(183,228,122,.15);border-radius:50%;inset:35px -22px;transform:rotate(48deg)}
     .visual-frame:after{inset:72px -42px;transform:rotate(-48deg);border-color:rgba(183,228,122,.09)}
     .visual-core{position:relative;width:178px;height:178px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#273426,#151d17);border:1px solid rgba(183,228,122,.4);box-shadow:0 0 90px rgba(183,228,122,.12),inset 0 0 35px rgba(183,228,122,.07);animation:gentleFloat 6s ease-in-out infinite}
@@ -81,18 +81,17 @@
     .socials{display:flex;gap:9px;flex-wrap:wrap}
     .socials a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border:1px solid var(--line);font-size:.76rem;font-weight:600;color:#c7d0c4;transition:border-color .2s,color .2s}
     .socials a:hover{border-color:var(--accent);color:var(--accent)}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
-    .reveal.in-view{opacity:1;transform:none}
-    @keyframes gentleFloat{50%{transform:translateY(-9px)}}
+    .reveal{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);will-change:opacity,transform}.reveal.in-view{opacity:1;transform:translate3d(0,0,0)}.service-grid .service:nth-child(2),.approach .approach-item:nth-child(2){transition-delay:.12s}.service-grid .service:nth-child(3),.approach .approach-item:nth-child(3){transition-delay:.24s}.section-heading.reveal{transition-delay:.04s}
+    
     @media(max-width:850px){.hero{grid-template-columns:1fr;gap:25px;padding:80px 0 55px}.visual{min-height:350px;max-width:560px;width:100%;margin:auto}.section{padding:80px 0}.about-grid{grid-template-columns:1fr;gap:24px}.about-card{min-height:205px}.section-heading{grid-template-columns:1fr;gap:18px}.service-grid{grid-template-columns:1fr 1fr}.contact-panel{align-items:flex-start;flex-direction:column;padding:40px}}
-    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:68px}.navlinks{display:none}.brand{font-size:.78rem}.nav .button{min-height:41px;padding:0 12px;font-size:.69rem}.hero{padding:68px 0 38px;min-height:auto}h1{font-size:clamp(3.15rem,15vw,4.8rem)}.hero-copy{font-size:.95rem}.visual{min-height:300px}.visual-core{width:145px;height:145px}.visual-core img{width:82px;height:82px}.visual-frame{inset:24px 18px}.section{padding:68px 0}.service-grid,.approach{grid-template-columns:1fr}.service{min-height:230px}.approach{gap:1px}.contact-panel{padding:30px 23px}.footer-row{align-items:flex-start;flex-direction:column}.socials{width:100%}.socials a{flex:1}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:68px}.navlinks{display:none}.brand{font-size:.78rem}.nav .button{min-height:41px;padding:0 12px;font-size:.69rem}.hero{padding:68px 0 38px;min-height:auto}h1{font-size:clamp(3.15rem,15vw,4.8rem)}.hero-copy{font-size:.95rem}.visual{min-height:300px}.brand-stage{min-height:340px;padding:20px}.stage-mark{margin-top:42px;width:95px;height:95px}.stage-mark svg{width:65px;height:65px}.stage-bottom{margin-top:37px;font-size:.42rem}.section{padding:68px 0}.service-grid,.approach{grid-template-columns:1fr}.service{min-height:230px}.approach{gap:1px}.contact-panel{padding:30px 23px}.footer-row{align-items:flex-start;flex-direction:column}.socials{width:100%}.socials a{flex:1}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Zylix Awe home"><img src="logo.png" alt=""><span class="brand-accent">ZYLIX</span> AWE</a>
+      <a class="brand" href="#home" aria-label="Zylix Awe home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 9H32L12 31H32" stroke="#64e6b1" stroke-width="5" stroke-linecap="square"/></svg></span><span class="brand-accent">ZYLIX</span> AWE</a>
       <nav class="navlinks" aria-label="Main navigation">
         <a href="#about">About</a><a href="#services">Services</a><a href="#approach">Approach</a>
       </nav>
@@ -113,9 +112,12 @@
         <p class="hero-footnote">Curious by nature. A builder by choice. Focused on what lasts.</p>
       </div>
       <div class="visual reveal" aria-label="Subtle abstract Web3-inspired visual">
-        <div class="visual-frame"></div><span class="visual-dot dot-one"></span><span class="visual-dot dot-two"></span><span class="visual-dot dot-three"></span>
-        <div class="visual-core"><img src="logo.png" alt="Zylix Awe"></div>
-        <div class="visual-caption">Ideas into meaningful progress</div>
+        <div class="brand-stage">
+          <div class="stage-top"><span class="stage-live"></span> INDEPENDENT DIGITAL BUILDER <span class="stage-index">01 / 03</span></div>
+          <div class="stage-mark" aria-hidden="true"><svg viewBox="0 0 120 120" fill="none"><path d="M24 25H96L36 95H96" stroke="url(#markGradient)" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter"/><path d="M24 25V43" stroke="#E8FFF5" stroke-width="5" stroke-linecap="round"/><defs><linearGradient id="markGradient" x1="20" y1="20" x2="100" y2="100"><stop stop-color="#B1F7D7"/><stop offset="1" stop-color="#36B98A"/></linearGradient></defs></svg></div>
+          <div class="stage-word">BUILD WITH<br><span>INTENTION.</span></div>
+          <div class="stage-bottom"><span>WEB3 / MARKETING / GROWTH</span><span class="stage-line"></span><span>LONG-TERM THINKING</span></div>
+        </div>
       </div>
     </section>
 
@@ -177,7 +179,7 @@
 
   <footer>
     <div class="wrap footer-row">
-      <div><a class="brand" href="#home"><img src="logo.png" alt=""><span class="brand-accent">ZYLIX</span> AWE</a><p class="footer-note">© <span id="year"></span> Zylix Awe. Built with a long-term mindset.</p></div>
+      <div><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 9H32L12 31H32" stroke="#64e6b1" stroke-width="5" stroke-linecap="square"/></svg></span><span class="brand-accent">ZYLIX</span> AWE</a><p class="footer-note">© <span id="year"></span> Zylix Awe. Built with a long-term mindset.</p></div>
       <nav class="socials" aria-label="Contact links">
         <a href="mailto:abdulbasitawe44@gmail.com">Email ↗</a>
         <a href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
