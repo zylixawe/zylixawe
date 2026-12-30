@@ -1,180 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Abdulbasit Awe - Make Money Online</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b12">
+  <meta name="description" content="Zylix Awe — building in digital business, Web3, marketing and technology. Strategic outreach and content for crypto campaigns.">
+  <title>Zylix Awe — Building What's Next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Inter', sans-serif;
-    }
-
-    body {
-      background-color: #f9f9f9;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #fff;>
-      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-      padding: 1rem 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    header h1 {
-      font-size: 1.5rem;
-    }
-
-    .logo {
-      width: 50px;
-      height: 50px;
-      object-fit: contain;
-    }
-
-    nav a {
-      margin: 0 1rem;
-      text-decoration: none;
-      color: #333;
-      font-weight: 500;
-    }
-
-    nav a:hover {
-      color: #0070f3;
-    }
-
-    .container {
-      max-width: 1000px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-    }
-
-    section {
-      margin-bottom: 3rem;
-    }
-
-    h2 {
-      font-size: 2rem;
-      margin-bottom: 1rem;
-      color: #0070f3;
-    }
-
-    form input,
-    form textarea {
-      width: 100%;
-      padding: 0.75rem;
-      margin-bottom: 1rem;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-    }
-
-    form button {
-      padding: 0.75rem 1.5rem;
-      background-color: #0070f3;
-      color: white;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-
-    .social-links a {
-      display: inline-block;
-      margin-right: 1rem;
-      margin-bottom: 0.5rem;
-      color: #0070f3;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem;
-      background: #fff;
-      border-top: 1px solid #eee;
-      margin-top: 2rem;
-    }
-
-    @media (max-width: 600px) {
-      nav {
-        display: none;
-      }
-
-      header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
+    :root{--bg:#070b12;--panel:#0d1420;--panel2:#101b29;--text:#f3f7fb;--muted:#91a0b3;--line:rgba(159,185,210,.14);--cyan:#5eead4;--blue:#60a5fa;--lime:#b8f36b;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{background:var(--bg);color:var(--text);font-family:Manrope, sans-serif;line-height:1.7;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 80% 8%,rgba(25,112,145,.16),transparent 34%),radial-gradient(ellipse at 10% 42%,rgba(45,76,151,.13),transparent 35%),linear-gradient(180deg,#080d15,#070b12 65%)}
+    #network{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.55}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .mono{font-family:"DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;color:var(--cyan)}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(7,11,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.12em;font-size:.92rem}
+    .brand img{width:39px;height:39px;object-fit:contain;border-radius:11px}
+    .brand span{color:var(--cyan)}
+    .navlinks{display:flex;align-items:center;gap:30px;color:#b6c2d0;font-size:.82rem;font-weight:700}
+    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--cyan)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid rgba(94,234,212,.45);border-radius:8px;background:rgba(94,234,212,.09);color:#dffff9;font-weight:800;font-size:.8rem;transition:transform .25s,background .25s,border-color .25s}
+    .nav-cta:hover,.btn:hover{transform:translateY(-3px);background:rgba(94,234,212,.16);border-color:var(--cyan)}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px;padding:95px 0 105px;position:relative}
+    .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:25px}
+    .eyebrow:before{content:"";width:30px;height:1px;background:var(--cyan)}
+    h1{font-size:clamp(3.3rem,7.2vw,6.5rem);line-height:.99;letter-spacing:-.075em;font-weight:800;max-width:760px}
+    h1 .gradient{background:linear-gradient(105deg,#eafcff 5%,#65e9d4 48%,#78a9ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{max-width:570px;color:#a9b6c5;font-size:1.04rem;margin:27px 0 32px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+    .btn.primary{background:linear-gradient(110deg,#5eead4,#80e7bb);color:#06110f;border:0;box-shadow:0 8px 35px rgba(94,234,212,.15)}
+    .btn.secondary{background:rgba(255,255,255,.025);border-color:var(--line);color:#dce6ef}
+    .hero-note{margin-top:26px;color:#77889c;font: .68rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+    .orbital{height:470px;position:relative;display:grid;place-items:center;isolation:isolate}
+    .orbital:before,.orbital:after{content:"";position:absolute;border:1px solid rgba(94,234,212,.18);border-radius:50%;width:360px;height:360px;transform:rotateX(64deg) rotate(-20deg);box-shadow:0 0 65px rgba(94,234,212,.06),inset 0 0 55px rgba(94,234,212,.04);animation:orbit 18s linear infinite}
+    .orbital:after{width:280px;height:280px;border-color:rgba(96,165,250,.24);transform:rotateX(65deg) rotate(40deg);animation-direction:reverse;animation-duration:24s}
+    .core{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 35% 30%,#244b59,#122333 50%,#0a111c 78%);border:1px solid rgba(94,234,212,.42);box-shadow:0 0 80px rgba(45,212,191,.18),inset 0 0 35px rgba(94,234,212,.13);animation:float 5s ease-in-out infinite}
+    .core:before{content:"";position:absolute;inset:-12px;border:1px solid rgba(94,234,212,.13);border-radius:50%;border-top-color:var(--cyan);animation:spin 8s linear infinite}
+    .core img{width:105px;height:105px;object-fit:contain;filter:drop-shadow(0 0 20px rgba(94,234,212,.25))}
+    .orbit-tag{position:absolute;padding:9px 13px;border:1px solid var(--line);background:rgba(12,20,31,.82);backdrop-filter:blur(12px);border-radius:7px;color:#cbd8e5;font: .65rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+    .tag-a{top:52px;left:0}.tag-b{right:-5px;top:130px}.tag-c{bottom:65px;left:10px}.tag-d{right:0;bottom:48px}
+    .signal{display:inline-block;width:7px;height:7px;background:var(--lime);border-radius:50%;margin-right:8px;box-shadow:0 0 12px var(--lime);animation:pulse 2s infinite}
+    .section{padding:105px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:42px}
+    .section-head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.08;letter-spacing:-.06em;margin-top:13px}
+    .section-head p{max-width:430px;color:var(--muted);font-size:.93rem}
+    .about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:start}
+    .about-mark{min-height:290px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(94,234,212,.09),rgba(96,165,250,.035) 55%,rgba(255,255,255,.015));display:flex;flex-direction:column;justify-content:space-between;padding:28px;overflow:hidden;position:relative}
+    .about-mark:after{content:"Z";position:absolute;font-size:19rem;line-height:1;font-weight:800;right:-20px;bottom:-85px;color:rgba(94,234,212,.055)}
+    .about-mark strong{font-size:1.45rem;letter-spacing:-.04em;max-width:180px;line-height:1.2}
+    .about-text p{color:#aebaca;margin-bottom:19px;font-size:1rem}
+    .about-text p:last-child{margin-bottom:0;color:#e2eaf2}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:28px 25px 30px;min-height:290px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(16,27,41,.9),rgba(10,17,27,.9));transition:transform .3s,border-color .3s,box-shadow .3s;position:relative;overflow:hidden}
+    .service:before{content:"";position:absolute;width:130px;height:130px;right:-60px;top:-65px;border-radius:50%;background:rgba(94,234,212,.07);filter:blur(5px)}
+    .service:hover{transform:translateY(-7px);border-color:rgba(94,234,212,.42);box-shadow:0 20px 55px rgba(0,0,0,.2)}
+    .service-num{font: .7rem "DM Mono",monospace;color:var(--cyan)}
+    .service-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:10px;background:rgba(94,234,212,.09);border:1px solid rgba(94,234,212,.16);font-size:1.25rem;margin:30px 0 20px}
+    .service h3{font-size:1.15rem;margin-bottom:10px;letter-spacing:-.025em}
+    .service p{font-size:.86rem;color:var(--muted)}
+    .why{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .why-card{padding:27px;border:1px solid var(--line);border-radius:11px;background:rgba(13,20,32,.72)}
+    .why-card h3{font-size:1rem;margin-bottom:8px}.why-card p{font-size:.88rem;color:var(--muted)}
+    .why-card .check{color:var(--cyan);font-size:1.2rem;margin-bottom:17px}
+    .cta-panel{padding:58px;border-radius:16px;border:1px solid rgba(94,234,212,.22);background:radial-gradient(ellipse at 85% 10%,rgba(94,234,212,.13),transparent 35%),linear-gradient(120deg,#101d2a,#0b1420);display:flex;align-items:center;justify-content:space-between;gap:35px;position:relative;overflow:hidden}
+    .cta-panel h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.06em;margin:12px 0}
+    .cta-panel p{color:var(--muted);max-width:520px;font-size:.9rem}
+    footer{border-top:1px solid var(--line);padding:34px 0 40px}
+    .footer-row{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    .footer-copy{color:#718196;font-size:.76rem}
+    .socials{display:flex;gap:10px;flex-wrap:wrap}
+    .socials a{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border:1px solid var(--line);border-radius:7px;color:#d5e0eb;font-size:.77rem;font-weight:800;transition:.2s}
+    .socials a:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+    .socials svg{width:16px;height:16px;fill:currentColor}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @keyframes orbit{to{transform:rotateX(64deg) rotate(340deg)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes float{50%{transform:translateY(-12px)}}
+    @keyframes pulse{50%{opacity:.45;box-shadow:0 0 3px var(--lime)}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:10px;padding:80px 0 55px}.hero-copy{max-width:650px}.orbital{height:390px;max-width:550px;width:100%;margin:auto}.section{padding:78px 0}.about-grid{grid-template-columns:1fr;gap:25px}.about-mark{min-height:210px}.services{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.cta-panel{padding:38px;align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.navlinks{display:none}.brand{font-size:.8rem}.nav-cta{padding:10px 12px;font-size:.72rem}.hero{min-height:auto;padding:75px 0 35px}h1{font-size:clamp(3.15rem,16vw,5rem)}.hero-copy{font-size:.94rem}.orbital{height:320px}.orbital:before{width:265px;height:265px}.orbital:after{width:205px;height:205px}.core{width:145px;height:145px}.core img{width:82px;height:82px}.tag-a{top:30px;left:0}.tag-b{right:0;top:85px}.tag-c{bottom:38px;left:0}.tag-d{right:0;bottom:30px}.orbit-tag{font-size:.55rem;padding:7px 9px}.services,.why{grid-template-columns:1fr}.service{min-height:250px}.section{padding:68px 0}.cta-panel{padding:28px 23px}.footer-row{align-items:flex-start;flex-direction:column}.socials{width:100%}.socials a{flex:1;justify-content:center;min-width:90px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-
-  <header>
-    <h1>𝚉𝚈𝙻𝙸𝚇 𝙰𝚆𝙴</h1>
-    <img src="logo.png" alt="Logo" class="logo" />
+  <canvas id="network" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Zylix Awe home"><img src="logo.png" alt=""><span>ZYLIX</span> AWE</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#services">What I Offer</a><a href="#why">Why Me</a>
+      </nav>
+      <a class="nav-cta" href="mailto:abdulbasitawe44@gmail.com">LET'S CONNECT ↗</a>
+    </div>
   </header>
 
-  <div class="container">
-
-    <section id="intro">
-      <h2>Welcome</h2>
-      <p>Hello! I'm Abdulbasit Awe nicknamed (𝚉𝚈𝙻𝙸𝚇 𝙰𝚆𝙴). I'm a digital promotion and marketing expert. I help individuals and online business owners make real money online through a combination of digital strategies, smart tools, and community building.</p>
+  <main>
+    <section class="wrap hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow mono"><span class="signal"></span>Independent mind. Builder's mindset.</div>
+        <h1>BUILDING<br><span class="gradient">WHAT'S NEXT.</span></h1>
+        <p class="hero-copy">I don't wait for opportunities. I look for them, create them, and grow them. Exploring the intersection of digital business, Web3, marketing and technology — one meaningful move at a time.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#services">EXPLORE WHAT I DO <span>↗</span></a>
+          <a class="btn secondary" href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer">FOLLOW THE JOURNEY ↗</a>
+        </div>
+        <div class="hero-note">Curiosity in motion · Value over noise · Built for the long term</div>
+      </div>
+      <div class="orbital" aria-label="Abstract animated Web3 network artwork">
+        <span class="orbit-tag tag-a">WEB3 / DIGITAL</span>
+        <span class="orbit-tag tag-b">IDEAS → IMPACT</span>
+        <span class="orbit-tag tag-c">GROWTH MINDSET</span>
+        <span class="orbit-tag tag-d"><span class="signal"></span>Always building</span>
+        <div class="core"><img src="logo.png" alt="Zylix Awe logo"></div>
+      </div>
     </section>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>With 5+ years of experience in digital marketing, I’ve helped numerous clients increase their online visibility, drive traffic, and convert leads. I specialize in:</p>
-      <ul>
-        <li>Ecommerce Marketing</li>
-        <li>Affiliate Programs</li>
-        <li>WhatsApp Automation & Group Growth</li>
-        <li>Paid Ads, Email Campaigns, SEO & CRO</li>
-        <li>Crypto & DeFi Promotions</li>
-      </ul>
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono">01 / THE PERSON BEHIND THE BUILD</div><h2>More than a title.<br>A mindset.</h2></div>
+          <p>Learning, connecting and creating with a long-term view. The goal is not just to be present in the digital space — it's to contribute something that lasts.</p>
+        </div>
+        <div class="about-grid reveal">
+          <div class="about-mark"><div class="mono">ABOUT / ZYLIX AWE</div><strong>Still growing.<br>Never standing still.</strong><div class="mono">THE BEGINNING IS NOW ↗</div></div>
+          <div class="about-text">
+            <p>I am a builder. I don't wait for opportunities. I look for them, create them, and grow them. I am passionate about digital business, Web3, marketing, and technology.</p>
+            <p>I enjoy learning new skills, building communities, promoting ideas, and helping projects grow. I believe in long-term growth. Every skill I learn, every connection I make, and every project I work on is a step toward building a respected brand.</p>
+            <p>My goal is to create businesses that last, earn from my knowledge, and become known for delivering value. I am still growing, but I refuse to stay where I started.</p>
+            <p>This is only the beginning.<br><strong>— Zylix Awe</strong></p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="How-I-Generate-Income">
-      <h2>How I Make Money Online</h2>
-      <p>I generate income online through various streams, both Naira and Cryptocurrency paying updates:</p>
-      <ul>
-        <li>Offering marketing services on Upwork and Twitter</li>
-        <li>Running digital product campaigns</li>
-        <li>Affiliate marketing & Referral Offers Promotion</li>
-        <li>Managing WhatsApp/Telegram communities</li>
-        <li>Crypto/NFT promotions & referral programs</li>
-      </ul>
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono">02 / WHAT I OFFER</div><h2>Make the right<br>people pay attention.</h2></div>
+          <p>Focused digital outreach for crypto and airdrop campaigns — connecting projects with relevant communities through clear messaging and measurable activity.</p>
+        </div>
+        <div class="services">
+          <article class="service reveal"><div class="service-num">SERVICE / 01</div><div class="service-icon">◎</div><h3>Targeted Outreach</h3><p>I use relevant platforms and communities where cryptocurrency enthusiasts are active, helping campaigns put their links in front of an audience that makes sense.</p></article>
+          <article class="service reveal"><div class="service-num">SERVICE / 02</div><div class="service-icon">✳</div><h3>Engaging Content</h3><p>I create clear, compelling promotional messages that communicate an airdrop's value and encourage interested users to learn more and sign up.</p></article>
+          <article class="service reveal"><div class="service-num">SERVICE / 03</div><div class="service-icon">⌁</div><h3>Analytics Tracking</h3><p>I track engagement signals and share useful performance insights, giving campaigns a clearer view of how their outreach is doing.</p></article>
+        </div>
+      </div>
     </section>
 
-    <section id="contact-form">
-      <h2>Contact Me</h2>
-      <form action="https://formspree.io/f/your_form_id" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required />
-        <input type="email" name="_replyto" placeholder="Your Email" required />
-        <textarea name="message" rows="5" placeholder="Your Message..." required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
+    <section class="section" id="why">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono">03 / WHY WORK WITH ME</div><h2>Intentional work.<br>Meaningful growth.</h2></div>
+          <p>Good promotion is more than dropping links. It takes audience awareness, thoughtful communication and a commitment to doing things properly.</p>
+        </div>
+        <div class="why">
+          <article class="why-card reveal"><div class="check">✦</div><h3>Crypto-space understanding</h3><p>I understand the crypto environment and the importance of reaching people who are genuinely interested in a campaign.</p></article>
+          <article class="why-card reveal"><div class="check">✦</div><h3>Tailored outreach</h3><p>Each campaign deserves a considered approach, with messaging and community selection shaped around its goals.</p></article>
+          <article class="why-card reveal"><div class="check">✦</div><h3>Value-led communication</h3><p>I aim to make campaign information clear and useful, without relying on misleading claims or empty hype.</p></article>
+          <article class="why-card reveal"><div class="check">✦</div><h3>Long-term perspective</h3><p>I value relationships, learning and consistent improvement — not just a quick burst of attention.</p></article>
+        </div>
+      </div>
     </section>
 
-    <section id="social">
-      <h2>Join My Community</h2>
-      <div class="social-links">
-        <a href="https://chat.whatsapp.com/CPGSa7OwLXRDpIBIrrxz0h?mode=ac_t" target="_blank">Join My WhatsApp Group</a><br/>
-        <a href="https://wa.me/2348165882199" target="_blank">Chat on WhatsApp</a><br/>
-        <a href="https://facebook.com/zylixawepage" target="_blank">Facebook Page</a><br/>
-        <a href="https://x.com/zylixawe" target="_blank">Twitter Profile</a><br/>
-      </div
+    <section class="section">
+      <div class="wrap">
+        <div class="cta-panel reveal">
+          <div><div class="mono">YOUR NEXT CAMPAIGN STARTS HERE</div><h2>Let's build<br>something that moves.</h2><p>Have a crypto campaign, airdrop or digital project in mind? Let's talk about your goals and how thoughtful outreach can support them.</p></div>
+          <a class="btn primary" href="mailto:abdulbasitawe44@gmail.com?subject=Let's%20discuss%20a%20campaign">START A CONVERSATION ↗</a>
+        </div>
+      </div>
     </section>
-
-  </div>
+  </main>
 
   <footer>
-    &copy; 2025 Abdulbasit Awe. All rights reserved.
+    <div class="wrap footer-row">
+      <div><a class="brand" href="#home"><img src="logo.png" alt=""><span>ZYLIX</span> AWE</a><div class="footer-copy">© <span id="year"></span> Zylix Awe. Built with a long-term mindset.</div></div>
+      <div class="socials" aria-label="Contact and social links">
+        <a href="mailto:abdulbasitawe44@gmail.com" aria-label="Email Zylix Awe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5Z"/></svg>Email</a>
+        <a href="https://x.com/just_zylixawe" target="_blank" rel="noopener noreferrer" aria-label="Zylix Awe on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 13.6 4.7 22H1.5l7.3-8.4L.8 2h6.5l4.5 7.9L18.9 2Zm-1.1 17.8h1.7L6.3 4.1H4.5Z"/></svg>X / Twitter</a>
+        <a href="https://wa.me/2348165882199" target="_blank" rel="noopener noreferrer" aria-label="Chat with Zylix Awe on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.4 23.5l6-1.6A11.8 11.8 0 0 0 20.5 3.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4a11 11 0 0 0 4.2 3.7c.6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>WhatsApp</a>
+      </div>
+    </div>
   </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      }), {threshold: .12});
+      revealItems.forEach(item => observer.observe(item));
+    } else revealItems.forEach(item => item.classList.add('visible'));
 
+    // Lightweight animated Web3-inspired node field. Respects reduced-motion settings.
+    const canvas = document.getElementById('network');
+    const ctx = canvas.getContext('2d');
+    let points = [], w = 0, h = 0, raf = 0;
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const count = Math.min(75, Math.max(28, Math.floor(w * h / 18000)));
+      points = Array.from({length: count}, () => ({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22}));
+    }
+    function draw() {
+      ctx.clearRect(0,0,w,h);
+      for (let i=0;i<points.length;i++) {
+        const p=points[i]; p.x+=p.vx; p.y+=p.vy;
+        if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+        ctx.beginPath();ctx.arc(p.x,p.y,1.25,0,Math.PI*2);ctx.fillStyle='rgba(94,234,212,.42)';ctx.fill();
+        for(let j=i+1;j<points.length;j++){
+          const q=points[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.sqrt(dx*dx+dy*dy);
+          if(dist<125){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle='rgba(96,165,250,'+((1-dist/125)*.12)+')';ctx.lineWidth=.7;ctx.stroke();}
+        }
+      }
+      raf=requestAnimationFrame(draw);
+    }
+    resize();
+    if(!reduceMotion){draw();window.addEventListener('resize',()=>{cancelAnimationFrame(raf);resize();draw();},{passive:true});}
+    else {ctx.clearRect(0,0,w,h);}
+  </script>
 </body>
 </html>
