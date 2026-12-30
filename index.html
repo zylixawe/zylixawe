@@ -22,8 +22,74 @@ footer{padding:30px 0 38px}.footer{display:flex;justify-content:space-between;al
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:80px 0 70px;gap:15px}.signal{min-height:440px;max-width:600px;width:100%;margin:auto}.section{padding:88px 0}.about-layout{grid-template-columns:1fr;gap:35px}.about-body{margin-left:3px}.section-top{margin-bottom:42px}.contact-box{align-items:flex-start;flex-direction:column}}
 @media(max-width:600px){.shell{width:calc(100% - 38px)}.top{height:70px}.navlinks{display:none}.nav-cta{padding:10px 12px;font-size:10px}.hero{padding:75px 0 55px;min-height:0}h1{font-size:clamp(57px,16vw,88px)}h1 span{padding-left:5vw}.hero-intro{font-size:14px;margin:27px 0}.hero-note{margin-top:35px}.signal{min-height:350px}.signal-core{width:74%;padding:18px}.signal-top,.signal-bottom{font-size:7px}.tag-a{right:-4px;top:7%}.tag-b{left:-4px;bottom:7%}.section{padding:78px 0}.section-top{display:block}.section-aside{padding-top:20px}.section-title{font-size:clamp(43px,12vw,65px)}.about-body{padding-left:20px;font-size:13px}.service-row{grid-template-columns:42px 1fr 24px;gap:12px;padding:24px 0}.service-row p{grid-column:2/3;grid-row:2}.service-row .go{grid-column:3;grid-row:1}.method{grid-template-columns:1fr}.method article{min-height:170px;padding:24px}.method article+article{border-left:0;border-top:1px solid var(--line)}.method h3{margin:28px 0 8px}.contact{padding:70px 0}.contact-box{padding:34px 25px;gap:28px}.contact .primary{width:100%;justify-content:space-between}.footer{align-items:flex-start;flex-direction:column}.social{gap:18px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* --- bespoke motion system / kinetic signal direction --- */
+:root{--night:#050914;--panel:#0a1225;--blue:#547dff;--ice:#f2f5ff;--muted:#9aa8c5}
+body{background:#050914}
+body:before{background:radial-gradient(ellipse at 70% 42%,rgba(45,91,255,.14),transparent 38%),linear-gradient(135deg,#050914,#070d1c 55%,#080d1a)}
+#motion-field{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.8}
+#scroll-progress{position:fixed;z-index:20;left:0;top:0;height:2px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#4b70ff,#9ab2ff);box-shadow:0 0 14px #527cff}
+.top{position:sticky;top:0;z-index:15;background:rgba(5,9,20,.72);backdrop-filter:blur(18px);border-color:rgba(150,175,255,.12)}
+.wordmark{font-size:13px;letter-spacing:.2em}.navlinks a{position:relative}.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--blue);transition:right .3s}.navlinks a:hover:after{right:0}
+.hero{min-height:calc(100svh - 82px);padding:80px 0 85px;grid-template-columns:1.12fr .88fr;gap:0;position:relative}
+.hero-copy{padding:20px 0 20px 3.2vw}
+.hero-kicker{font-size:9px;letter-spacing:.18em}
+h1{font-size:clamp(68px,10.5vw,148px);line-height:.78;letter-spacing:-.115em;font-weight:600}
+h1 span{padding-left:10vw;color:transparent;-webkit-text-stroke:1px #7e9dff;text-shadow:0 0 45px rgba(67,110,255,.13)}
+.hero-intro{font-size:14px;max-width:390px;margin:38px 0 28px}
+.primary{background:#eff3ff;color:#081127;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 12px 40px rgba(55,105,255,.13);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s,color .35s}
+.primary:hover{background:#547dff;color:white;transform:translateY(-4px) scale(1.025)}
+.signal{min-height:550px;perspective:900px}
+.signal:before{background-size:27px 27px;opacity:.55}
+.signal:after{width:82%;border-color:rgba(89,131,255,.25);animation:frameTurn 24s linear infinite}
+.signal-core{width:min(76%,410px);transform:rotate(-9deg) translateY(8px);transition:transform .8s cubic-bezier(.2,.8,.2,1);animation:coreFloat 7s ease-in-out infinite;box-shadow:24px 32px 100px rgba(0,0,0,.48),inset 0 0 65px rgba(54,100,225,.16)}
+.signal:hover .signal-core{transform:rotate(-3deg) translateY(-8px) scale(1.025)}
+.signal-mark{font-size:clamp(74px,10vw,132px);letter-spacing:-.15em}
+.float-tag{animation:tagDrift 5s ease-in-out infinite}.tag-b{animation-delay:-2.5s}
+@keyframes coreFloat{0%,100%{translate:0 0}50%{translate:0 -13px}}
+@keyframes frameTurn{to{transform:rotate(405deg)}}
+@keyframes tagDrift{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.ticker{background:rgba(8,15,32,.8);border-color:rgba(130,160,255,.2)}
+.ticker-track{width:max-content;animation:tickerMove 32s linear infinite;padding:20px 0}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes tickerMove{to{transform:translateX(-35%)}}
+.section{padding:150px 0;border-color:rgba(150,175,255,.12);position:relative}
+.section-top{align-items:end;margin-bottom:90px}
+.section-title{font-size:clamp(54px,8vw,105px);line-height:.82;letter-spacing:-.105em}
+.section-aside{border-left:1px solid var(--blue);padding:8px 0 8px 20px;font-size:12px}
+.about-layout{grid-template-columns:.9fr 1.1fr;gap:12vw}
+.statement{font-size:clamp(32px,4.2vw,58px);line-height:1.05;letter-spacing:-.075em}
+.statement em{color:#86a3ff}
+.about-body{border-left:0;padding-left:0;position:relative}
+.about-body:before{content:"";display:block;width:48px;height:1px;background:var(--blue);margin:8px 0 28px}
+.services-list{border-top:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(130,160,255,.15)}
+.service-row{background:#080f20;min-height:250px;padding:32px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:18px;position:relative;overflow:hidden;border:0;transition:background .4s,transform .4s}
+.service-row:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,80%) var(--my,20%),rgba(67,111,255,.2),transparent 48%);opacity:0;transition:opacity .4s}
+.service-row:hover{padding:32px;transform:translateY(-4px);background:#0b1731}
+.service-row:hover:before{opacity:1}
+.service-row .index,.service-row h3,.service-row p,.service-row .go{position:relative;z-index:1}
+.service-row h3{font-size:clamp(25px,3vw,38px);margin-top:22px}
+.service-row p{max-width:330px;font-size:12px}
+.service-row .go{align-self:flex-end;font-size:27px;transition:transform .3s}.service-row:hover .go{transform:translate(5px,-5px)}
+.method{border:0;gap:12px}
+.method article{background:linear-gradient(145deg,rgba(17,29,58,.9),rgba(8,14,29,.88));border:1px solid rgba(130,160,255,.16);min-height:260px;padding:30px;transition:transform .35s,border-color .35s}
+.method article:hover{transform:translateY(-8px);border-color:rgba(103,143,255,.65)}
+.method article+article{border-left:1px solid rgba(130,160,255,.16)}
+.method h3{font-size:22px;margin:60px 0 12px}
+.contact{padding:100px 0 120px}
+.contact-box{min-height:370px;padding:65px;background:radial-gradient(ellipse at 85% 15%,rgba(66,108,255,.24),transparent 42%),linear-gradient(120deg,#0d1a3a,#080f20);border-color:rgba(100,140,255,.45)}
+.contact-box:after{font-size:clamp(100px,17vw,230px);right:-1%;top:5%;color:rgba(112,148,255,.055)}
+.contact h2{font-size:clamp(54px,7vw,92px);letter-spacing:-.1em}
+.reveal{opacity:0;transform:translate3d(0,34px,0) scale(.985);filter:blur(5px);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1),filter .85s}
+.reveal.visible{opacity:1;transform:none;filter:blur(0)}
+.service-row.reveal{transform:translateY(28px)}.service-row.reveal.visible{transform:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;min-height:0;padding:85px 0 65px}.hero-copy{padding-left:0}.signal{min-height:450px}.section{padding:105px 0}.section-top{margin-bottom:55px}.about-layout{grid-template-columns:1fr;gap:38px}.contact-box{min-height:350px}}
+@media(max-width:600px){.shell{width:calc(100% - 34px)}.top{height:66px}.hero{padding:72px 0 48px}h1{font-size:clamp(64px,18vw,100px)}.hero-intro{max-width:340px}.signal{min-height:350px;margin-top:12px}.signal-core{width:72%}.section{padding:82px 0}.section-top{margin-bottom:42px}.section-title{font-size:clamp(52px,15vw,78px)}.services-list{grid-template-columns:1fr}.service-row{min-height:220px;padding:25px}.service-row:hover{padding:25px}.method{grid-template-columns:1fr;gap:10px}.method article{min-height:210px}.method article+article{border:1px solid rgba(130,160,255,.16)}.method h3{margin:42px 0 10px}.contact{padding:65px 0 80px}.contact-box{padding:34px 25px;min-height:390px}.contact h2{font-size:clamp(52px,14vw,74px)}}
+@media(prefers-reduced-motion:reduce){#motion-field,#scroll-progress{display:none}.ticker-track{animation:none}.signal:after,.signal-core,.float-tag{animation:none}.reveal{filter:none}}
+
 </style></head>
 <body>
+<canvas id="motion-field" aria-hidden="true"></canvas><div id="scroll-progress"></div>
 <header class="top"><div class="shell nav"><a class="wordmark" href="#home"><b>ZYLIX</b> AWE</a><nav class="navlinks"><a href="#about">Perspective</a><a href="#services">Capabilities</a><a href="#approach">Principles</a></nav><a class="nav-cta" href="mailto:abdulbasitawe44@gmail.com?subject=Campaign%20enquiry">START A CONVERSATION ↗</a></div></header>
 <main>
 <section class="shell hero" id="home"><div class="hero-copy reveal"><div class="eyebrow hero-kicker">Independent digital builder / Web3 & growth</div><h1>MAKE THE<br><span>SIGNAL</span><br>MATTER.</h1><p class="hero-intro">Attention is everywhere. The right attention moves things forward. I work across Web3 outreach, campaign content and community growth to help promising projects reach people who care.</p><div class="hero-actions"><a class="primary" href="#services">Explore capabilities <span>↗</span></a><a class="text-link" href="https://x.com/just_zylixawe" target="_blank" rel="noopener">Find me on X ↗</a></div><div class="hero-note">CURIOUS BY NATURE — BUILT FOR WHAT'S NEXT</div></div>
@@ -39,5 +105,13 @@ footer{padding:30px 0 38px}.footer{display:flex;justify-content:space-between;al
 <section class="contact"><div class="shell"><div class="contact-box reveal"><div class="contact-copy"><div class="eyebrow">Have something worth building?</div><h2>LET'S MOVE<br>IT FORWARD.</h2><p>Tell me about your Web3 project, campaign or community. Let's get clear on the goal and find the right way to reach the people who matter.</p></div><a class="primary" href="mailto:abdulbasitawe44@gmail.com?subject=Let's%20talk%20about%20a%20project">Talk about a project <span>↗</span></a></div></div></section>
 </main>
 <footer><div class="shell footer"><div><a class="wordmark" href="#home"><b>ZYLIX</b> AWE</a><small>© <span id="year"></span> ZYLIX AWE / BUILT WITH INTENTION</small></div><nav class="social"><a href="https://x.com/just_zylixawe" target="_blank" rel="noopener">X / TWITTER ↗</a><a href="mailto:abdulbasitawe44@gmail.com">EMAIL ↗</a><a href="https://wa.me/2348165882199" target="_blank" rel="noopener">WHATSAPP ↗</a></nav></div></footer>
-<script>document.getElementById("year").textContent=new Date().getFullYear();const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;const els=document.querySelectorAll(".reveal");if("IntersectionObserver"in window&&!reduce){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add("visible"));</script>
+<script>document.getElementById("year").textContent=new Date().getFullYear();
+const canvas=document.getElementById("motion-field"),ctx=canvas.getContext("2d"),reduceMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let points=[],w=0,h=0,raf=0;
+function sizeField(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+"px";canvas.style.height=innerHeight+"px";points=Array.from({length:Math.min(95,Math.floor(innerWidth/14))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.22*devicePixelRatio,vy:(Math.random()-.5)*.22*devicePixelRatio,r:Math.random()*1.3+.35}))}
+function drawField(){ctx.clearRect(0,0,w,h);for(let i=0;i<points.length;i++){let p=points[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r*devicePixelRatio,0,Math.PI*2);ctx.fillStyle="rgba(112,151,255,.55)";ctx.fill();for(let j=i+1;j<points.length;j++){let q=points[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy);if(d<125*devicePixelRatio){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle="rgba(80,122,255,"+(1-d/(125*devicePixelRatio))*.12+")";ctx.lineWidth=devicePixelRatio;ctx.stroke()}}}raf=requestAnimationFrame(drawField)}
+if(!reduceMotion&&canvas&&ctx){sizeField();drawField();addEventListener("resize",sizeField,{passive:true})}
+const progress=document.getElementById("scroll-progress");let scrollTick=false;addEventListener("scroll",()=>{if(!scrollTick){requestAnimationFrame(()=>{let max=document.documentElement.scrollHeight-innerHeight;progress.style.transform="scaleX("+(max>0?scrollY/max:0)+")";scrollTick=false});scrollTick=true}},{passive:true});
+document.querySelectorAll(".service-row").forEach(card=>card.addEventListener("pointermove",e=>{let r=card.getBoundingClientRect();card.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");card.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%")}));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;const els=document.querySelectorAll(".reveal");if("IntersectionObserver"in window&&!reduce){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add("visible"));</script>
 </body></html>
